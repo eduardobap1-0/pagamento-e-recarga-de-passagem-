@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+int main() {
+    float passe = 0, recarga = 5.20, tarifa = 5.20 ;
+    int opc;
+ while (1)
+    {
+ 
+    printf("### sistema de cobrança ###\n");
+    printf("seu saldo é %.2f\n\n", passe);
+    printf("recarregar passe (1)\n");
+    printf("pagar tarifa (2)\n\n");
+
+    scanf("%d", &opc);
+
+    switch (opc) {
+        case 1:
+            printf("###voce selecionou recarga###\n");
+            passe = passe + recarga;
+            break;
+        case 2:
+            printf("###voce selecionou pagar a taxa###\n");
+            if (passe >= tarifa)
+            {
+                passe = passe - tarifa;
+               printf("voce pagou a tarifa\n");
+
+            } else
+            {
+                printf("voce nao tem saldo suficiente\n");
+            }
+            
+        
+        break;
+        default:
+            printf("opcao invalida\n");
+            break;
+        }
+    }
+    return 0;
+}
